@@ -1,1 +1,3 @@
-# whitepaper
+# Feel Clarity Brain Dump
+
+
