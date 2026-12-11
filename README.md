@@ -6,4 +6,5 @@
 
 ## Długoterminowe możliwości rozwoju
 
-Emotional Maturity Index based on Real Activities
+Emotional Maturity Index based on Real Activities for example chats and instagram accounts.
+
