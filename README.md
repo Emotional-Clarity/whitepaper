@@ -8,3 +8,4 @@
 
 Emotional Maturity Index based on Real Activities for example chats and instagram accounts.
 
+estimate contingency between two people
